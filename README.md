@@ -52,4 +52,3 @@ The [Releases](https://github.com/unpins/chafa/releases) page has standalone bin
 - **Full codec:** every image loader is enabled — AVIF, GIF, HEIF, JPEG, JXL, PNG, QOI, SVG, TIFF, WebP, XWD (plus CoreGraphics on macOS).
 - **Text in SVGs** uses the system's fonts: fontconfig on Linux, Core Text on
   macOS and DirectWrite on Windows.
-- **Windows:** built with mingw-w64.
